@@ -1,0 +1,9 @@
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Editor files
+.vscode/
+.idea/
